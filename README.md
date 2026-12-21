@@ -35,9 +35,7 @@ My primary contribution was developing the Spark-to-ClickHouse data pipeline, in
 - Exploring data-intensive architectures and scalable processing pipelines.
 - Expanding my knowledge of MLOps and AI engineering.
 
-### 🤝 Let's Connect
 
-I'm interested in collaborating on Data Engineering projects, distributed data systems, and challenging engineering problems.
 ### 🤝 Let's Connect
 
 - **LinkedIn:** [Pouria Khosravi](https://www.linkedin.com/in/pouria-khosravi-454599339/)
